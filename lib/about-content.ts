@@ -229,7 +229,7 @@ export const MEDIA_COL_2: MediaItem[] = [
   // 1列目の末尾にあったが、上に2件増えて行数が偏ったのでこちらの先頭へ
   // （直接の指示）。左→右の並び順自体は変わらない。
   {
-    text: "Rough Sketch of Art Director & Desginer 250",
+    text: "Rough Sketch of Art Director & Designer 250",
     linked: true,
     href: "https://books.mdn.co.jp/books/3225303024/",
   },
